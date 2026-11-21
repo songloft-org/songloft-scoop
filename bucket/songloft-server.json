@@ -1,13 +1,13 @@
 {
-    "version": "2.13.12",
+    "version": "2.13.13",
     "description": "Songloft - Self-hosted music server (CLI)",
     "homepage": "https://github.com/songloft-org/songloft",
     "license": "Apache-2.0",
     "conflicts": "songloft-bundled",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/songloft-org/songloft/releases/download/v2.13.12/songloft-windows-amd64.exe",
-            "hash": "a40944f442361fb156de7abdeacc4626b2c3768b1cf5fab4a4fe04ea3511c426",
+            "url": "https://github.com/songloft-org/songloft/releases/download/v2.13.13/songloft-windows-amd64.exe",
+            "hash": "e27d0b006c83a99d986953ae7b82c167f8a435c39e7d0316920180e104f338f9",
             "bin": [
                 [
                     "songloft-windows-amd64.exe",
@@ -16,8 +16,8 @@
             ]
         },
         "arm64": {
-            "url": "https://github.com/songloft-org/songloft/releases/download/v2.13.12/songloft-windows-arm64.exe",
-            "hash": "514b20c6782972c10bc5822a04bd07a66c227396594339081df6e1fc0e43c18a",
+            "url": "https://github.com/songloft-org/songloft/releases/download/v2.13.13/songloft-windows-arm64.exe",
+            "hash": "37764c0deca4a1cf40c03c08c76826d381d21c06a3433d6f594b17455a202463",
             "bin": [
                 [
                     "songloft-windows-arm64.exe",
