@@ -1,12 +1,12 @@
 {
     "version": "2.13.13",
     "description": "Songloft Player - A cross-platform music player",
-    "homepage": "https://github.com/songloft-org/songloft-player",
+    "homepage": "https://github.com/songloft-org/songloft-player-flutter",
     "license": "Apache-2.0",
     "conflicts": "songloft-bundled",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/songloft-org/songloft-player/releases/download/v2.13.13/songloft-windows-x64.zip",
+            "url": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v2.13.13/songloft-windows-x64.zip",
             "hash": "a06a4b602be06ef372f8433d05a7622017b0774d4bedc9aaed44b4c172ace736"
         }
     },
@@ -23,7 +23,7 @@
     ],
     "checkver": {
         "script": [
-            "$response = Invoke-RestMethod 'https://api.github.com/repos/songloft-org/songloft-player/releases/latest'",
+            "$response = Invoke-RestMethod 'https://api.github.com/repos/songloft-org/songloft-player-flutter/releases/latest'",
             "$response.tag_name"
         ],
         "regex": "v([\\d.]+)"
@@ -31,7 +31,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/songloft-org/songloft-player/releases/download/v$version/songloft-windows-x64.zip"
+                "url": "https://github.com/songloft-org/songloft-player-flutter/releases/download/v$version/songloft-windows-x64.zip"
             }
         }
     }
