@@ -8,13 +8,14 @@ scoop bucket add songloft-org https://github.com/songloft-org/scoop-package
 
 ## 应用说明
 
-本 Bucket 提供以下三个应用，请根据需要选择安装：
+本 Bucket 提供以下四个应用，请根据需要选择安装：
 
 | 应用 | 说明 |
 | --- | --- |
 | `songloft-server` | Songloft 自托管音乐服务端（CLI，仅命令行程序，不含图形界面） |
 | `songloft-player` | Songloft Player，跨平台音乐播放器（GUI 客户端，仅播放器，不含服务端） |
 | `songloft-bundled` | Songloft 服务端与 Flutter 前端（GUI）打包在一起的一体化版本，安装后同时包含服务端与播放器界面 |
+| `songloft-lynx-bundled` | Songloft 服务端与 Lynx 桌面播放器的一体包，适用于 64 位 Windows |
 
 ### 冲突说明
 
