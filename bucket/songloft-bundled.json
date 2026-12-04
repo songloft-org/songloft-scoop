@@ -1,12 +1,12 @@
 {
-    "version": "2.13.14",
+    "version": "2.13.15",
     "description": "Songloft - Self-hosted music server bundled with Flutter frontend (GUI)",
     "homepage": "https://github.com/songloft-org/songloft",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/songloft-org/songloft/releases/download/v2.13.14/songloft-bundled-windows-x64.zip",
-            "hash": "f831ad627ef3dd96663de6f350b33ad33390e948a4187ef12beb5d0efa04d2be"
+            "url": "https://github.com/songloft-org/songloft/releases/download/v2.13.15/songloft-bundled-windows-x64.zip",
+            "hash": "dd27527aeeee812b50f42cddb057e809a779df5af371cf6b2d6a9e5b1c8788d3"
         }
     },
     "conflicts": [

@@ -1,12 +1,12 @@
 {
-    "version": "2.13.14",
+    "version": "2.13.15",
     "description": "Songloft music server bundled with the Lynx desktop player",
     "homepage": "https://github.com/songloft-org/songloft",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/songloft-org/songloft/releases/download/v2.13.14/songloft-lynx-bundled-win32-x64.exe#/dl.7z",
-            "hash": "ddf2a1c9766c55e435dc54b670b67735dd58461714d19401b012ddf71caeb26d"
+            "url": "https://github.com/songloft-org/songloft/releases/download/v2.13.15/songloft-lynx-bundled-win32-x64.exe#/dl.7z",
+            "hash": "65c375e1c146c0aefe8d7ada60737e999f9e71693873b4ea3af3cb2efd9cb1a4"
         }
     },
     "extract_to": "installer",
