@@ -1,12 +1,12 @@
 {
-    "version": "2.13.16",
+    "version": "2.13.17",
     "description": "Songloft standalone Lynx desktop music player",
     "homepage": "https://github.com/songloft-org/songloft-player-lynx",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/songloft-org/songloft-player-lynx/releases/download/v2.13.16/songloft-lynx-standard-win32-x64.exe#/dl.7z",
-            "hash": "694c9ad543c3ea7ec3959f0131e572d8e042d5f43704e273b62f870f737252de"
+            "url": "https://github.com/songloft-org/songloft-player-lynx/releases/download/v2.13.17/songloft-lynx-standard-win32-x64.exe#/dl.7z",
+            "hash": "4b53736d336c6761031b97438e7aab7e446e5fe8e089ea7aa5f825d21862a349"
         }
     },
     "extract_to": "installer",
